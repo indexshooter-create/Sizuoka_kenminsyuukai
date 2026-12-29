@@ -1,3 +1,4 @@
 # GitHub Pagesで公開しないファイル
 exclude:
   - README.md
+  - AGENTS.md
