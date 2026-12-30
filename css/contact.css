@@ -3,7 +3,7 @@
 .section14 .img0 {
     width: 200px;
     height: 200px;
-    margin-left: 75px;
+    margin-left: clamp(1.25rem, -4.479167rem + 19.097222vw, 4.6875rem);
     margin-top: 20px;
 
 }
@@ -24,18 +24,18 @@
 }
 
 .section14 h1 {
-    font-size: 40px;
+    font-size: clamp(1.5rem, -1.076923rem + 10.25641vw, 2.5rem);
     padding-bottom: 5px;
-    margin-top: 75px;
+    margin-top: clamp(0px, -7.8125rem + 26.041667vw, 4.6875rem);
     letter-spacing: 1px;
     
 }
 
 .section14 h2 {
-    font-size: 20px;
+    font-size: clamp(1rem, 0.583333rem + 1.388889vw, 1.25rem);
     font-weight: 700px;
-    letter-spacing: 7px;
-    padding-left: 2px;
+    letter-spacing: clamp(0.3125rem, 0.104167rem + 0.694444vw, 0.4375rem);
+    padding-left: clamp(0.0625rem, -0.041667rem + 0.347222vw, 0.125rem);
     padding-top: 5px; 
 }
 
@@ -50,7 +50,7 @@
 
 .section15 .container {
     width: 100%;
-    max-width: 1920px;
+    max-width: clamp(43.75rem, -83.333333rem + 423.611111vw, 120rem);
     background-color: #ddf0f1;
     border-radius: 0px 0px 0px 0px;
     margin: 0px auto;
@@ -65,7 +65,6 @@
     max-width: 9rem;
     height: 100%;
     max-height: 9rem;
-    margin-left: 20px;
 
 }
 
@@ -80,18 +79,6 @@
     max-width: 200px;
 }
 
-.section14 h1 {
-    font-size: 2rem;
-    margin-top: 0px;
-    
-}
-
-.section14 h2 {
-  font-size: 1rem;
-    letter-spacing: 5px;
-    padding-left: 1px;
-}
-
 .section14 .taitorulogo .text {
     margin-right: 42px;
     margin-top: 30px;
@@ -103,32 +90,16 @@
     margin: 0 auto;
 }
 
-.section15 .container {
-    max-width: 700px;
-    margin: 0 auto;
-
-}
 }
 
 @media screen and (max-width: 402px) {
 /* セクション14 */
-
-.section14 .img0 {
-    margin-left: 20px;
-
-}
 
 .section14 .taitorulogo {
     margin-bottom: 30px;
     margin: 0 auto;
 }
 
-.section14 h1 {
-    font-size: 1.5rem;
-    margin-top: 0px;
-    
-}
-
 .section14 .taitorulogo .text {
     margin-right: 42px;
     margin-top: 30px;
@@ -140,8 +111,4 @@
     margin: 0 auto;
 }
 
-.section15 .container {
-    margin: 0 auto;
-
-}
 }

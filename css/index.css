@@ -1,14 +1,14 @@
 /* セクション1 */
 
 .section1 .container {
-  max-width: 1920px;
+  max-width: clamp(25.875rem, -131rem + 522.916667vw, 120rem);
   margin: 0 auto;
   
 }
 
 .section1 .container img {
-max-width: 1920px;
-padding: 5px;
+max-width: clamp(25.8rem, -131.2rem + 523.333333vw, 120rem);
+padding: clamp(0.125rem, -0.1875rem + 1.041667vw, 0.3125rem);
    background:
   linear-gradient(
     100deg,
@@ -22,7 +22,7 @@ padding: 5px;
 
 .section2 {
     width: 100%;
-    max-width: 1920px;
+    max-width: clamp(25.875rem, -131rem + 522.916667vw, 120rem);
     margin: 0 auto;
 
 }
@@ -32,14 +32,14 @@ padding: 5px;
     justify-content: left;
     align-items:center;
     margin: 0 auto;
-    max-width: 1700px;
+    max-width: clamp(106.25rem, 142.916667rem - 76.388889vw, 120rem);
     width: 100%;
 
 }
 
 .section2 .img0 {
     width: 100%;
-    max-width: 10rem;
+    max-width: clamp(6.5rem, 1.346154rem + 20.512821vw, 10rem);
 
 }
 
@@ -47,14 +47,14 @@ padding: 5px;
     padding-bottom: 5px;
     margin-top: 32px;
     max-width: 100%;
-    font-size: 2.5rem;
+    font-size: clamp(1.3rem, -0.7rem + 6.666667vw, 2.5rem);
 }
 
 .section2 h2 {
     width: 100%;
-    font-size: 1.2rem;
+    font-size: clamp(1rem, 0.666667rem + 1.111111vw, 1.2rem);
     font-weight: 700px;
-    letter-spacing: 7px;
+    letter-spacing: clamp(0.0625rem, -0.5625rem + 2.083333vw, 0.4375rem);
     padding-left: 5px;
     padding-top: 5px;
     
@@ -68,19 +68,19 @@ padding: 5px;
 /* セクション2-2 */
 
 .section2-2 {
-    max-width: 1880px;
+    max-width: clamp(25.875rem, -126.833333rem + 509.027778vw, 117.5rem);
     width: 100%;
     margin: 0 auto;
     background-color: #d8fbfd;
     padding-top: 5px;
     padding-bottom: 5px;
-    border-radius: 30px 30px 30px 30px;
+    border-radius: clamp(0.9375rem, -0.625rem + 5.208333vw, 1.875rem);
 }
 
 .section2-2 .row p {
     font-size: 25px;
     text-align: left;
-    letter-spacing: 1px;
+    letter-spacing: clamp(0px, -0.104167rem + 0.347222vw, 0.0625rem);
     line-height: 3; 
 }
 
@@ -94,7 +94,7 @@ padding: 5px;
 }
 
 .section2-2 .row img {
-    max-width: 45rem;
+    max-width: clamp(23.5rem, -12.333333rem + 119.444444vw, 45rem);
     width: 100%;
     background-size:cover ;
     background-position: center;
@@ -123,7 +123,7 @@ padding: 5px;
 .section2-3 .row img {
     width: 35rem;
     max-width: 100%;
-    border-radius: 25px;
+    border-radius: clamp(0.625rem, -0.9375rem + 5.208333vw, 1.5625rem);
     padding: 0px;
     align-items: center;
     margin-top: 30px;
@@ -154,21 +154,21 @@ padding: 5px;
 
 .section3 .img1 {
     width: 100%;
-    max-width: 10rem;
+    max-width: clamp(7.5rem, 3.333333rem + 13.888889vw, 10rem);
 }
 
 .section3 h1 {
     padding-bottom: 5px;
     margin-top: 32px;
     max-width: 100%;
-    font-size: 2.5rem;
+    font-size: clamp(1.3rem, -0.7rem + 6.666667vw, 2.5rem);
 }
 
 .section3 h2 {
     width: 100%;
-    font-size: 1.2rem;
+    font-size: clamp(1rem, 0.666667rem + 1.111111vw, 1.2rem);
     font-weight: 700px;
-    letter-spacing: 7px;
+    letter-spacing: clamp(0.0625rem, -0.5625rem + 2.083333vw, 0.4375rem);
     padding-left: 5px;
     padding-top: 5px;
     
@@ -178,9 +178,9 @@ padding: 5px;
 
 .section3-2 {
     margin: 0 auto;
-    max-width: 1880px;
+    max-width: clamp(25rem, -129.166667rem + 513.888889vw, 117.5rem);
     width: 100%;
-    border-radius: 30px;
+    border-radius: clamp(0.9375rem, -0.625rem + 5.208333vw, 1.875rem);
     background-color: #c3f1f1;
 
 }
@@ -188,7 +188,7 @@ padding: 5px;
 .section3-2 .row p {
     font-size: 25px;
     text-align: left;
-    letter-spacing: 1px;
+    letter-spacing: clamp(0px, -0.104167rem + 0.347222vw, 0.0625rem);
     line-height: 3; 
 }
 
@@ -204,7 +204,7 @@ padding: 5px;
 }
 
 .section3-2 .row img {
-    max-width: 45rem;
+    max-width: clamp(23.5rem, -12.333333rem + 119.444444vw, 45rem);
     width: 100%;
     background-size:cover ;
     background-position: center;
@@ -225,17 +225,17 @@ padding: 5px;
 .section4 h1 {
  margin: 0 auto;
  margin-bottom: 20px;
- font-size: 40px;
+ font-size: clamp(1.3rem, -0.7rem + 6.666667vw, 2.5rem);
  letter-spacing: 5px;
  border-bottom: 3px solid #57cbd0;
  color: #333333;
- width: 180px;
+ width: clamp(6.5rem, -1.416667rem + 26.388889vw, 11.25rem);
 
 
 }
 
 .section4 .list-9 {
-max-width: 40rem;
+max-width: clamp(25rem, 0px + 83.333333vw, 40rem);
 width: 100%;
 margin: 0 auto;
 }
@@ -270,32 +270,23 @@ margin: 0 auto;
 /* セクション1 */
 
 .section1 .container img {
-   max-width: 25.8rem;
    width: 100%;
-   padding: 2px;
 
 }
 
 .section1 .container {
-  max-width: 414px;
   margin: 0 auto;
 }
 
     /* セクション2 */
 
     .section2 {
-    max-width: 414px;
     margin: 0 auto;
 }
 
 .section2 .taitorulogo {
     justify-content: center;
-    max-width: 1920px;
 
-}
-
-.section2 .img0 {
-    max-width: 7.5rem;
 }
 
 .section2 .text {
@@ -304,13 +295,6 @@ margin: 0 auto;
 
 .section2 h1 {
     margin-top: 32px;
-    font-size: 1.3rem;
-}
-
-.section2 h2 {
-    font-size: 1rem;
-    letter-spacing: 1px;
-    
 }
 
 .section2 .heading-31 {
@@ -320,18 +304,15 @@ margin: 0 auto;
 /* セクション2-2 */
 
 .section2-2 {
-    max-width: 414px;
     margin: 0 auto;
     padding-top: 0px;
     padding-bottom: 0px;
     padding: 10px;
-    border-radius: 15px 15px 15px 15px;
 }
 
 .section2-2 .row p {
     font-size: 12px;
     text-align: center;
-    letter-spacing: 0px;
     line-height: 2.5; 
 }
 
@@ -342,7 +323,6 @@ margin: 0 auto;
 }
 
 .section2-2 .row img {
-    max-width: 23.5rem;
     margin-left: 5px;
     margin-right: 5px;
     padding: 0px 0px 0px 0px;
@@ -369,7 +349,6 @@ margin: 0 auto;
 .section2-3 .row img {
     width: 100%;
     max-width: 7rem;
-    border-radius: 10px;
     border: 2px solid #a5b5b8 ;
 }
 
@@ -388,33 +367,16 @@ margin: 0 auto;
     margin: 0 auto;
 }
 
-.section3 .img1 {
-    max-width: 7.5rem;
-}
-
 .section3 h1 {
     margin-top: 32px;
-    font-size: 1.3rem;
 
-}
-
-.section3 h2 {
-    font-size: 1rem;
-    letter-spacing: 1px;
-    
 }
 
 /* セクション3-2 */
 
-.section3-2 {
-    max-width: 400px;
-    border-radius: 15px 15px 15px 15px;
-}
-
 .section3-2 .row p {
     font-size: 12px;
     text-align: center;
-    letter-spacing: 0px;
     line-height: 2.5; 
     margin: 0 auto;
 }
@@ -425,7 +387,6 @@ margin: 0 auto;
 }
 
 .section3-2 .row img {
-    max-width: 23.5rem;
     margin-left: 5px;
     margin-right: 5px;
     padding: 0px 0px 0px 0px;
@@ -447,14 +408,11 @@ margin: 0 auto;
 .section4 h1 {
  margin: 0 auto;
  margin-bottom: 20px;
- font-size: 1.3rem;
  border-bottom: 2px solid #57cbd0;
- width: 104px;
  text-align: center;
 }
 
 .section4 .list-9 {
-max-width: 25rem;
 height: auto;
 margin: 0 auto;
 }
@@ -479,10 +437,6 @@ margin: 0 auto;
 
     .section2 {
     margin: 0 auto;
-}
-
-.section2 .img0 {
-    max-width: 6.5rem;
 }
 
 .section2 .text {

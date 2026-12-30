@@ -8,7 +8,7 @@
 .section6 .img0 {
     width: 200px;
     height: 200px;
-    margin-left: 75px;
+    margin-left: clamp(1.25rem, -4.479167rem + 19.097222vw, 4.6875rem);
     margin-top: 20px;
 
 }
@@ -31,9 +31,9 @@
 }
 
 .section6 h1 {
-    font-size: 40px;
+    font-size: clamp(1.5rem, -1.076923rem + 10.25641vw, 2.5rem);
     padding-bottom: 5px;
-    margin-top: 75px;
+    margin-top: clamp(0px, -7.8125rem + 26.041667vw, 4.6875rem);
     letter-spacing: 1px;
     
 }
@@ -41,15 +41,15 @@
 .section6 h2 {
     font-size: 20px;
     font-weight: 700px;
-    letter-spacing: 9px;
-    padding-left: 2px;
+    letter-spacing: clamp(0.3125rem, -0.104167rem + 1.388889vw, 0.5625rem);
+    padding-left: clamp(0.0625rem, -0.041667rem + 0.347222vw, 0.125rem);
     padding-top: 5px; 
 }
 
 /* セクション7 */
 
 .sutahhu {
-   border-radius: 50px 50px 50px 50px;
+   border-radius: clamp(0px, -5.208333rem + 17.361111vw, 3.125rem) clamp(3.125rem, 161.458333rem - 329.861111vw, 62.5rem);
    height: auto;
    display: flex; 
    justify-content: center;
@@ -66,10 +66,10 @@
 }
 
 .sutahhu img {
-    width: 30rem;
+    width: clamp(20rem, 3.333333rem + 55.555556vw, 30rem);
     padding: 5px;
     margin: 10px;
-    border-radius: 100px 30px 100px 30px;
+    border-radius: clamp(6.125rem, 5.916667rem + 0.694444vw, 6.25rem) 30px;
     background-color: #a5b5b8;
     
 }
@@ -106,7 +106,6 @@
     max-width: 9rem;
     height: 100%;
     max-height: 9rem;
-    margin-left: 20px;
 
 }
 
@@ -121,16 +120,8 @@
     max-width: 200px;
 }
 
-.section6 h1 {
-    font-size: 2rem;
-    margin-top: 0px;
-    
-}
-
 .section6 h2 {
   font-size: 1rem;
-    letter-spacing: 5px;
-    padding-left: 1px;
 }
 
 .section6 .taitorulogo .text {
@@ -140,14 +131,8 @@
 
 /* セクション7 */
 
-.sutahhu {
-   border-radius: 0px 1000px 0px 1000px;
-}
-
 .sutahhu img {
-    width: 20rem;
     margin: 10px;
-    border-radius: 98px 30px 98px 30px;
     
 }
 }
@@ -155,20 +140,9 @@
 @media screen and (max-width: 402px) {
 /* セクション6 */
 
-.section6 .img0 {
-    margin-left: 20px;
-
-}
-
 .section6 .taitorulogo {
     margin-bottom: 30px;
     margin: 0 auto;
-}
-
-.section6 h1 {
-    font-size: 1.5rem;
-    margin-top: 0px;
-    
 }
 
 .section6 h2 {

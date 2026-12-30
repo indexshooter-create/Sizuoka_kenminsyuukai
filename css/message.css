@@ -3,7 +3,7 @@
 .section12 .img0 {
     width: 200px;
     height: 200px;
-    margin-left: 75px;
+    margin-left: clamp(1.25rem, -4.479167rem + 19.097222vw, 4.6875rem);
     margin-top: 0px;
 
 }
@@ -26,9 +26,9 @@
 }
 
 .section12 h1 {
-    font-size: 40px;
+    font-size: clamp(2rem, 1.166667rem + 2.777778vw, 2.5rem);
     padding-bottom: 5px;
-    margin-top: 75px;
+    margin-top: clamp(0px, -7.8125rem + 26.041667vw, 4.6875rem);
     letter-spacing: 1px;
     
 }
@@ -36,15 +36,15 @@
 .section12 h2 {
     font-size: 20px;
     font-weight: 700px;
-    letter-spacing: 2px;
-    padding-left: 2px;
+    letter-spacing: clamp(0.0625rem, -0.041667rem + 0.347222vw, 0.125rem);
+    padding-left: clamp(0.0625rem, -0.041667rem + 0.347222vw, 0.125rem);
     padding-top: 5px; 
 }
 
 /* セクション13 */
 
 .section13 {
-    max-width: 1920px;
+    max-width: clamp(22.5rem, -140rem + 541.666667vw, 120rem);
     width: 100%;
     margin: 0 auto;
     
@@ -54,8 +54,8 @@
 
 .section13 .text2 p {
     font-size: 1rem;
-    letter-spacing: 1px;
-    line-height: 2.2rem;
+    letter-spacing: clamp(0px, -0.104167rem + 0.347222vw, 0.0625rem);
+    line-height: clamp(1.5rem, 0.333333rem + 3.888889vw, 2.2rem);
     text-align: start;
     max-width: 700px;
     width: 100%;;
@@ -64,7 +64,7 @@
 }
 
 .section13 img {
-   width: 18rem;
+   width: clamp(10.3rem, -2.533333rem + 42.777778vw, 18rem);
    margin: 2px;
    margin-top: 30px;
    
@@ -82,7 +82,7 @@
     margin-bottom: 30px;
     max-width: 600px;
     width: 100%;
-    padding: 5px;
+    padding: clamp(0px, -0.520833rem + 1.736111vw, 0.3125rem);
     margin-left: 670px;
     
 }
@@ -95,7 +95,6 @@
     max-width: 9rem;
     height: 100%;
     max-height: 9rem;
-    margin-left: 20px;
 
 }
 
@@ -115,30 +114,14 @@
     max-width: 200px;
 }
 
-.section12 h1 {
-    font-size: 2rem;
-    margin-top: 0px;
-    
-}
-
 .section12 h2 {
   font-size: 0.8rem;
-    letter-spacing: 1px;
-    padding-left: 1px;
 }
 
 /* セクション13 */
 
-.section13 {
-    max-width: 360px;
-    
-
-}
-
 .section13 .text2 p {
     font-size: 0.6rem;
-    letter-spacing: 0px;
-    line-height: 1.5rem;
     text-align: center;
     ;
     font-weight: 400;
@@ -148,7 +131,6 @@
 }
 
 .section13 img {
-   width: 10.3rem;
    margin-bottom: 10px;
    margin-top: 0px;
    
@@ -157,18 +139,12 @@
 .section13 .text2 {
     border: 2px solid #797878;
     margin-bottom: 30px;
-    padding: 0px;
     margin-left: 0px;
 }
 }
 
 @media screen and (max-width: 402px) {
 /* セクション12 */
-
-.section12 .img0 {
-    margin-left: 20px;
-
-}
 
 .section12 .taitorulogo {
     margin-bottom: 30px;
@@ -178,11 +154,6 @@
 .section12 .taitorulogo .text {
     margin-right: 42px;
     margin-top: 30px;
-}
-
-.section12 h1 {
-    margin-top: 0px;
-    
 }
 
 /* セクション13 */

@@ -19,14 +19,14 @@ header {
 }
 
 header .container {
-    max-width: 1720px;
+    max-width: clamp(25.75rem, -110.5rem + 454.166667vw, 107.5rem);
     width: 100%;
     margin: 0 auto;
    
 }
 
 header .container img {
-    max-width: 28rem;
+    max-width: clamp(25rem, 20rem + 16.666667vw, 28rem);
     width: 100%;
     padding: 10px;   
 }
@@ -50,7 +50,7 @@ header ul {
 
 header ul li {
     font-size: 18px;
-    margin: 8px;
+    margin: clamp(0.125rem, -0.5rem + 2.083333vw, 0.5rem);
     letter-spacing: 1px;
 }
 
@@ -153,7 +153,7 @@ body {
 
 footer {
     background-color: #c7c9c7;
-    margin-top: 50px;
+    margin-top: clamp(0.9375rem, -2.708333rem + 12.152778vw, 3.125rem);
 }
 
 footer .row {
@@ -166,48 +166,35 @@ footer .row {
 }
 
 footer img {
-height: 50px;
-width: 50px;
+height: clamp(2.5rem, 1.458333rem + 3.472222vw, 3.125rem);
+width: clamp(2.5rem, 1.458333rem + 3.472222vw, 3.125rem);
 
 }
 
 footer p {
     font-size: 1rem;
-    margin-left: 50px;
+    margin-left: clamp(0.625rem, -3.541667rem + 13.888889vw, 3.125rem);
 }
 
 @media screen and (max-width: 480px) {
 /* フッター */
 
-footer {
-    margin-top: 15px;
-}
-
 footer .row {
     margin: 0 auto;
 }
 
-footer img {
-height: 40px;
-width: 40px;
-
-}
-
 footer p {
     font-size: 0.7rem;
-    margin-left: 10px;
 }
 
 /* ヘッダー */
 
 header .container {
-    max-width: 412px;
     margin: 0 auto;
    
 }
 
 header .container img {
-    max-width: 25rem;
     transition-duration: 0.2s;
 }
 
@@ -223,7 +210,6 @@ header ul {
 
 header ul li {
     font-size: 0.6rem;
-    margin: 2px;
 }
 
  /* 表（イベント概要と活動記録） */
@@ -240,16 +226,8 @@ header ul li {
 @media screen and (max-width: 402px) {
 /* フッター */
 
-footer {
-    margin-top: 15px;
-}
-
 footer .row {
     margin: 0 auto;
-}
-
-footer p {
-    margin-left: 10px;
 }
 
 /* ヘッダー */
@@ -265,7 +243,6 @@ header .row {
 
 header ul li {
     font-size: 0.5rem;
-    margin: 2px;
 }
 
  /* 表（イベント概要と活動記録） */
