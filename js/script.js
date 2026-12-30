@@ -20,7 +20,9 @@ thumbnails.forEach((thumbnail) => {
   });
 });
 
-modal.addEventListener('click', () => {
-  modal.style.display = 'none';
-});
+if (modal) {
+  modal.addEventListener('click', () => {
+    modal.style.display = 'none';
+  });
+}
 
