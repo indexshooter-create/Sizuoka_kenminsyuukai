@@ -39,6 +39,22 @@ GitHub Pagesの設定ファイル。`exclude`に書いたファイルは、サ�
 - プルリクエストは「目的・変更内容・設計者チェック」で書く。
 - イシューは「問題（目的）・解決方法」で書く。
 
+## 公開前チェック
+
+`main`へのプルリクエストを作ると、GitHub Actionsが`main`と比較して確認する（`.github/workflows/check.yml`、`tests/`）。
+
+- **失敗になる:** `main`よりエラーが増えた。ハンバーガーメニューや画像の拡大表示が動かない。
+- **失敗にならない:** 見た目の違い。実行結果の`report`にある画像を人が確認する。
+
+手元で実行する場合:
+
+```sh
+npm ci
+npx playwright install chromium
+git worktree add ../base origin/main
+node tests/check.mjs ../base . report
+```
+
 ## 入れてはいけない情報
 
 公開リポジトリのため、パスワードや個人情報は入れない。
