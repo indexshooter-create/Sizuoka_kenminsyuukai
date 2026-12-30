@@ -5,44 +5,7 @@
 Wikiを参照。
 
 - [Gitの操作](https://github.com/indexshooter-create/Sizuoka_kenminsyuukai/wiki/Git%E3%81%AE%E6%93%8D%E4%BD%9C): ブランチ、コミット、プッシュ、マージ、フェッチ、プル
-
-## GitHubについて
-
-### イシューについて
-
-不具合、要望、やることなどを書いて、相談・管理する場所。
-
-テンプレート: [Issueのテンプレート](https://github.com/indexshooter-create/Sizuoka_kenminsyuukai/wiki/Issue%E3%81%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88)
-
-```mermaid
-flowchart LR
-    A["READMEがないと<br>気づく"] --> B["イシュー作成<br>「READMEを追加したい」"]
-    B --> C["コメントで<br>書く内容を相談"]
-    C --> D["担当者が<br>README.mdを追加"]
-    D --> E["イシューを閉じる"]
-```
-
-### プルリクエストについて
-
-ブランチの変更を`main`に取り込んでもらうための依頼。マージ前に内容を確認可能。
-
-テンプレート: [Pull-Requestのテンプレート](https://github.com/indexshooter-create/Sizuoka_kenminsyuukai/wiki/Pull-Request%E3%81%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88)
-
-```mermaid
-sequenceDiagram
-    participant W as 作業する人
-    participant G as GitHub
-    participant R as 確認する人
-    W->>G: test/readmeをプッシュ
-    W->>G: PR「テスト：空のREADMEを追加。」を作成
-    R->>G: 追加されたREADME.mdを確認
-    opt 修正が必要な場合
-        R->>G: コメントで指摘
-        W->>G: 修正してプッシュ
-    end
-    R->>G: mainにマージ
-    Note over G: サイトを自動で再デプロイ
-```
+- [GitHubの使い方](https://github.com/indexshooter-create/Sizuoka_kenminsyuukai/wiki/GitHub%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9): イシュー、プルリクエストとテンプレート
 
 ## GitHub Pagesについて
 
