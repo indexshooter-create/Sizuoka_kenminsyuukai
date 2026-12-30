@@ -4,7 +4,7 @@ import http from 'node:http';
 import path from 'node:path';
 import { add } from './static.mjs';
 
-const WIDTHS = [1280, 480, 402, 360];
+const WIDTHS = [1280, 600, 480, 402, 360];
 const TYPES = {
   '.html': 'text/html; charset=utf-8',
   '.css': 'text/css',
