@@ -27,6 +27,19 @@ jobs:
         with:
           node-version: 24
 
+      # 公開時と同じJekyllで組み立ててから調べる
+      - name: 変更前を組み立てる
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./base
+          destination: ./site/base
+
+      - name: 変更後を組み立てる
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./head
+          destination: ./site/head
+
       - name: 日本語フォントを入れる
         run: sudo apt-get update && sudo apt-get install -y fonts-noto-cjk
 
@@ -38,7 +51,7 @@ jobs:
 
       - name: チェック
         working-directory: head
-        run: node tests/check.mjs ../base . ../report
+        run: node tests/check.mjs ../site/base ../site/head ../report
 
       - name: 結果の画像を保存
         if: always()

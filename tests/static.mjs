@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { HtmlValidate } from 'html-validate';
 
-const SKIP_DIRS = new Set(['.git', '.github', 'node_modules', 'tests', 'report']);
+const SKIP_DIRS = new Set(['.git', '.github', 'node_modules', 'tests', 'report', '_site']);
 
 // サイトのファイル一覧（大文字・小文字を区別して照合するため）
 export function listFiles(dir, prefix = '') {
