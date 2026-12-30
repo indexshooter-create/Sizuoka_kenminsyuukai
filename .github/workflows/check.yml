@@ -1,0 +1,48 @@
+# mainへのプルリクエストで、公開前チェックを実行する
+name: check
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 変更後を取得
+        uses: actions/checkout@v7
+        with:
+          path: head
+
+      - name: 変更前を取得
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: 日本語フォントを入れる
+        run: sudo apt-get update && sudo apt-get install -y fonts-noto-cjk
+
+      - name: 準備
+        working-directory: head
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+
+      - name: チェック
+        working-directory: head
+        run: node tests/check.mjs ../base . ../report
+
+      - name: 結果の画像を保存
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: report
+          path: report
