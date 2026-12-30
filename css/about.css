@@ -303,3 +303,22 @@ width: 100%;
     font-size: 0.8rem;
     }
 }
+
+/* 画面の幅より大きい指定があると横にはみ出すので、幅に収める（481px以上） */
+@media screen and (min-width: 481px) {
+  .section5 p,
+  .section5 .texttop,
+  .section5 .textbottom {
+    width: min(920px, calc(100vw - 210px));
+  }
+
+  .section5 th {
+    white-space: nowrap;
+  }
+}
+
+@media screen and (min-width: 481px) and (max-width: 599px) {
+  .section5 .taitorulogo {
+    margin-right: 0;
+  }
+}

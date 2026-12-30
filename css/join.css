@@ -749,3 +749,77 @@
     
 }
 }
+
+/* 画面の幅より大きい指定があると横にはみ出すので、幅に収める（481px以上） */
+@media screen and (min-width: 481px) {
+  .section9-3 img {
+    max-width: min(45rem, calc(100% - 140px));
+  }
+}
+
+@media screen and (min-width: 481px) and (max-width: 1199px) {
+  /* 1列に並ぶので、文章と画像を箱の中央に揃える */
+  .section9-3 .row2,
+  .section10 .row1 {
+    justify-content: center;
+  }
+
+  .section9-3 .row2 p {
+    margin: 0 auto;
+    padding: 0 16px;
+  }
+
+  .section10 .ate {
+    width: 100%;
+  }
+
+  .section9-3 img,
+  .section10 .row1 img {
+    display: block;
+    max-width: min(45rem, calc(100% - 32px));
+    margin: 20px auto;
+  }
+
+  .section10 .text2 {
+    margin-left: 0;
+    margin-right: 24px;
+  }
+
+  .section10 .text3 {
+    margin-right: 0;
+  }
+
+  .section11 .text1 h2 {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* 左右の画像は、文章の下に2枚並べる */
+  .section11 .box {
+    flex-wrap: wrap;
+  }
+
+  .section11 .text1 {
+    order: -1;
+    width: 100%;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .section11 img {
+    width: 40vw;
+    margin: 0 10px 20px;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .section11 img {
+    max-width: 26vw;
+  }
+}
+
+@media screen and (min-width: 481px) and (max-width: 599px) {
+  .section9 .taitorulogo {
+    margin-right: 0;
+  }
+}
