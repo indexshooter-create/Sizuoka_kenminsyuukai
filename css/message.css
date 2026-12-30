@@ -169,3 +169,21 @@
     margin-left: 0px;
 }
 }
+
+/* 画面の幅より大きい指定があると横にはみ出すので、幅に収める（481px以上） */
+@media screen and (min-width: 481px) {
+  .section13 .text2 {
+    margin-left: clamp(0px, 100% - 600px, 670px);
+  }
+}
+
+@media screen and (min-width: 481px) and (max-width: 599px) {
+  .section12 .taitorulogo {
+    margin-right: 0;
+  }
+
+  .section12 .img0 {
+    width: 150px;
+    height: 150px;
+  }
+}

@@ -112,3 +112,10 @@
 }
 
 }
+
+/* 画面の幅より大きい指定があると横にはみ出すので、幅に収める（481px以上） */
+@media screen and (min-width: 481px) and (max-width: 599px) {
+  .section14 .taitorulogo {
+    margin-right: 0;
+  }
+}
