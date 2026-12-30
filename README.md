@@ -76,3 +76,37 @@ gitGraph
     merge "GitHubのmain(origin/main)" id: "READMEを反映" tag: "pullで更新をインストール"
 ```
 
+## GitHubについて
+
+### イシューについて
+
+不具合、要望、やることなどを書いて、相談・管理する場所。
+
+```mermaid
+flowchart LR
+    A["READMEがないと<br>気づく"] --> B["イシュー作成<br>「READMEを追加したい」"]
+    B --> C["コメントで<br>書く内容を相談"]
+    C --> D["担当者が<br>README.mdを追加"]
+    D --> E["イシューを閉じる"]
+```
+
+### プルリクエストについて
+
+ブランチの変更を`main`に取り込んでもらうための依頼。マージ前に内容を確認可能。
+
+```mermaid
+sequenceDiagram
+    participant W as 作業する人
+    participant G as GitHub
+    participant R as 確認する人
+    W->>G: test/readmeをプッシュ
+    W->>G: PR「テスト：空のREADMEを追加。」を作成
+    R->>G: 追加されたREADME.mdを確認
+    opt 修正が必要な場合
+        R->>G: コメントで指摘
+        W->>G: 修正してプッシュ
+    end
+    R->>G: mainにマージ
+    Note over G: サイトを自動で再デプロイ
+```
+
