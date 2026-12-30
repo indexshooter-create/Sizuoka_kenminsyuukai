@@ -1,12 +1,5 @@
 # 静岡ケンミン集会Webサイト
 
-## GitとGitHubの使い方
-
-Wikiを参照。
-
-- [Gitの操作](https://github.com/indexshooter-create/Sizuoka_kenminsyuukai/wiki/Git%E3%81%AE%E6%93%8D%E4%BD%9C): ブランチ、コミット、プッシュ、マージ、フェッチ、プル
-- [GitHubの使い方](https://github.com/indexshooter-create/Sizuoka_kenminsyuukai/wiki/GitHub%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9): イシュー、プルリクエストとテンプレート
-
 ## GitHub Pagesについて
 
 このサイトは、GitHubの無料Web公開機能「GitHub Pages」で公開。
