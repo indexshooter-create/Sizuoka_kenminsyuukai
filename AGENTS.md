@@ -21,12 +21,14 @@ GitHub Pagesの設定ファイル。`exclude`に書いたファイルは、サ�
 | HTML | ページ |
 |---|---|
 | `index.html` | トップ |
-| `gaiyou.html` | イベント概要 |
-| `katudou.html` | 活動記録 |
-| `sankahouhou.html` | 参加方法 |
-| `sutahhu.html` | スタッフ紹介 |
-| `syusai.html` | 主催より |
-| `toiawase.html` | お問い合わせ |
+| `about.html` | イベント概要 |
+| `activities.html` | 活動記録 |
+| `join.html` | 参加方法 |
+| `staff.html` | スタッフ紹介 |
+| `message.html` | 主催より |
+| `contact.html` | お問い合わせ |
+
+`gaiyou.html`などの古い名前のファイルは、新しいページへ転送するだけのページ。古いURLのために残す。
 
 ヘッダー、メニュー、フッターは各HTMLに直接書かれている。直すときは全ページに反映する。
 
@@ -43,9 +45,10 @@ GitHub Pagesの設定ファイル。`exclude`に書いたファイルは、サ�
 
 ## 公開前チェック
 
-`main`へのプルリクエストを作ると、GitHub Actionsが`main`と比較して確認する（`.github/workflows/check.yml`、`tests/`）。
+プルリクエストを作ると、GitHub Actionsが向き先のブランチと比較して確認する（`.github/workflows/check.yml`、`tests/`）。
 
-- **失敗になる:** `main`よりエラーが増えた。ハンバーガーメニューや画像の拡大表示が動かない。
+- **失敗になる:** 向き先よりエラーが増えた。ハンバーガーメニューや画像の拡大表示が動かない。転送ページから移動しない。
+- **ページの名前を変えるとき:** 古い名前で転送ページを残すと、変更前の同じページと比較する。
 - **失敗にならない:** 見た目の違い。実行結果の`report`にある画像を人が確認する。
 
 手元で実行する場合:
@@ -64,13 +67,13 @@ node tests/check.mjs ../base . report
 ```md
 | ページ・画面幅 | 変更前 | 変更後 |
 |---|---|---|
-| gaiyou 402px | ![変更前](./gaiyou_402_base.png) | ![変更後](./gaiyou_402_head.png) |
+| about 402px | ![変更前](./about_402_base.png) | ![変更後](./about_402_head.png) |
 ```
 
 `--attach`で画像をアップロードする（新規作成の場合は`gh pr create`で同じ指定をする）。
 
 ```sh
-gh pr edit <番号> --body-file report/body.md --attach report/gaiyou_402_base.png --attach report/gaiyou_402_head.png
+gh pr edit <番号> --body-file report/body.md --attach report/about_402_base.png --attach report/about_402_head.png
 ```
 
 ## 入れてはいけない情報
