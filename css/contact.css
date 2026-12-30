@@ -1,0 +1,114 @@
+/* セクション14 */
+
+.section14 .img0 {
+    width: 200px;
+    height: 200px;
+    margin-left: clamp(1.25rem, -4.479167rem + 19.097222vw, 4.6875rem);
+    margin-top: 20px;
+
+}
+
+.section14 .taitorulogo {
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    margin: 0 auto;
+    margin-right: 150px;
+    margin-bottom: 15px;
+}
+
+.section14 .heading-31 {
+    border-bottom: 3px solid #000000;
+    color: #333333;
+    width:250px;
+}
+
+.section14 h1 {
+    font-size: clamp(1.5rem, -1.076923rem + 10.25641vw, 2.5rem);
+    padding-bottom: 5px;
+    margin-top: clamp(0px, -7.8125rem + 26.041667vw, 4.6875rem);
+    letter-spacing: 1px;
+    
+}
+
+.section14 h2 {
+    font-size: clamp(1rem, 0.583333rem + 1.388889vw, 1.25rem);
+    font-weight: 700px;
+    letter-spacing: clamp(0.3125rem, 0.104167rem + 0.694444vw, 0.4375rem);
+    padding-left: clamp(0.0625rem, -0.041667rem + 0.347222vw, 0.125rem);
+    padding-top: 5px; 
+}
+
+/* セクション15 */
+
+.section15 {
+   width: 100%;
+    max-width: 1920px; 
+    background-color: #ffffff;
+    margin: 0 auto;
+}
+
+.section15 .container {
+    width: 100%;
+    max-width: clamp(43.75rem, -83.333333rem + 423.611111vw, 120rem);
+    background-color: #ddf0f1;
+    border-radius: 0px 0px 0px 0px;
+    margin: 0px auto;
+    
+}
+
+@media screen and (max-width: 480px) {
+/* セクション14 */
+
+.section14 .img0 {
+    width: 100%;
+    max-width: 9rem;
+    height: 100%;
+    max-height: 9rem;
+
+}
+
+.section14 .taitorulogo {
+    margin-bottom: 30px;
+    margin: 0 auto;
+}
+
+.section14 .heading-31 {
+    border-bottom: 2px solid #000000;
+    width: 100%;
+    max-width: 200px;
+}
+
+.section14 .taitorulogo .text {
+    margin-right: 42px;
+    margin-top: 30px;
+}
+
+/* セクション15 */
+
+.section15 {
+    margin: 0 auto;
+}
+
+}
+
+@media screen and (max-width: 402px) {
+/* セクション14 */
+
+.section14 .taitorulogo {
+    margin-bottom: 30px;
+    margin: 0 auto;
+}
+
+.section14 .taitorulogo .text {
+    margin-right: 42px;
+    margin-top: 30px;
+}
+
+/* セクション15 */
+
+.section15 {
+    margin: 0 auto;
+}
+
+}

@@ -6,7 +6,8 @@
 
 - **`main`ブランチの内容は、GitHub Pagesでそのまま公開される。**
 - 公開サイト: https://indexshooter-create.github.io/Sizuoka_kenminsyuukai/
-- `main`が更新されると、数十秒〜数分で反映される。手元でのビルドは不要。
+- `main`が更新されると、数十秒〜数分で反映される。
+- ページは、公開するときにGitHub PagesのJekyllが組み立てる。手元でのビルドは不要。
 
 ### `_config.yml`
 
@@ -28,9 +29,28 @@ GitHub Pagesの設定ファイル。`exclude`に書いたファイルは、サ�
 | `message.html` | 主催より |
 | `contact.html` | お問い合わせ |
 
-`gaiyou.html`などの古い名前のファイルは、新しいページへ転送するだけのページ。古いURLのために残す。
+### 共通部分
 
-ヘッダー、メニュー、フッターは各HTMLに直接書かれている。直すときは全ページに反映する。
+ヘッダー、メニュー、フッターは`_includes`のファイルにまとめている。直すときは、そのファイルだけを直す。
+
+| ファイル | 中身 |
+|---|---|
+| `_includes/header.html` | ヘッダー |
+| `_includes/menu.html` | メニューとハンバーガーボタン |
+| `_includes/footer.html` | フッター |
+
+- 各ページは、`{% include header.html %}`のように読み込む。先頭の`---`の2行は消さない（消すと組み立てられない）。
+- HTMLファイルを直接開くと、共通部分は表示されない。表示を見るときは`npm run preview`で組み立て、`_site`のファイルを開く。
+- 手元の組み立てで使えるのは`include`だけ。ほかのJekyllの書き方を使うときは`tests/build.mjs`も直す。
+
+### CSS
+
+各ページは、`css/common.css`と、ページ名と同じ名前のCSSを読み込む。
+
+- `common.css`: 複数のページで使う指定（全体、ヘッダー、メニュー、フッター、表）
+- `about.css`などのページ名のCSS: そのページだけの指定
+
+画面の幅で大きさだけを変えるときは、`clamp(最小, 可変値, 最大)`を使う。並び方などの形を変えるときは`@media`を使う。
 
 ## 作業の進め方
 

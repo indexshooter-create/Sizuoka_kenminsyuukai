@@ -6,6 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
+import { build } from './build.mjs';
 import { capture, checkBehavior, checkRedirects, serve } from './browser.mjs';
 import { checkHtml, listFiles, pagesOf, redirectsOf } from './static.mjs';
 import { compareShots } from './visual.mjs';
@@ -20,7 +21,9 @@ fs.mkdirSync(outDir, { recursive: true });
 // BROWSER_CHANNEL=msedge などで、インストール済みのブラウザを使える
 const browser = await chromium.launch({ channel: process.env.BROWSER_CHANNEL });
 
-async function inspect(dir) {
+async function inspect(source) {
+  // _includesを使うページは、組み立ててから調べる
+  const dir = build(source);
   const files = listFiles(dir);
   // 転送ページは中身がないので、撮影と動作の確認はしない
   const redirects = redirectsOf(dir, files);

@@ -3,7 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "check": "node tests/check.mjs"
+    "check": "node tests/check.mjs",
+    "preview": "node tests/build.mjs _site"
   },
   "devDependencies": {
     "html-validate": "^11.30.0",

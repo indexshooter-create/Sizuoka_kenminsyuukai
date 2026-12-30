@@ -1,3 +1,5 @@
+---
+---
 <!DOCTYPE html>
 <html lang="ja">
 
@@ -10,48 +12,18 @@
   <!-- リセットCSS -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/destyle.css@3.0.2/destyle.css">
 
-  <!-- style.CSS -->
-  <link rel="stylesheet" href="./css/style.css">
+  <!-- CSS（全ページ共通、このページ用） -->
+  <link rel="stylesheet" href="./css/common.css">
+  <link rel="stylesheet" href="./css/about.css">
 
   <!-- Google font -->
 
 </head>
 
 <body>
-  <!-- ヘッダー -->
-  <header>
-    <div class="container">
-      <div class="row">
-        <a href="index.html"><img src="./imgs/yokologo.png" alt="logo"></a>
-        <ul>
-          <li><a href="./about.html">・イベント概要</a></li>
-          <li><a href="./activities.html">・活動記録</a></li>
-          <li><a href="./join.html">・参加方法</a></li>
-          <li><a href="./staff.html">・スタッフ紹介</a></li>
-          <li><a href="./message.html">・主催より</a></li>
-          <li><a href="./contact.html">・お問い合わせ</a></li>
-        </ul>
-      </div>
-    </div>
-  </header>
+  {% include header.html %}
 
-  <!-- メニュー -->
-  <nav class="menu">
-    <div class="hamburger">
-      <span></span>
-      <span></span>
-      <span></span>
-    </div>
-    <ul>
-      <li><a href="./index.html">トップ</a></li>
-      <li><a href="./about.html">イベント概要</a></li>
-      <li><a href="./activities.html">活動記録</a></li>
-      <li><a href="./join.html">参加方法</a></li>
-      <li><a href="./staff.html">スタッフ紹介</a></li>
-      <li><a href="./message.html">主催より</a></li>
-      <li><a href="./contact.html">お問い合わせ</a></li>
-    </ul>
-  </nav>
+  {% include menu.html %}
 
   <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
   <!-- セクション5 -->
@@ -104,17 +76,7 @@
     </div>
   </div>
 
-  <!-- フッター -->
-  <footer>
-    <div class="footer">
-      <div class="row">
-        <a href="https://x.com/ShizuokaSyuukai"><img src="./imgs/icons8-ツイッターx-96.png" alt="X" class="photo"></a>
-        <a href="https://discord.com/invite/rZhDCcDfVj"><img src="./imgs/icons8-discordの新しいロゴ-96.png" alt="Discord"
-            class="photo"></a>
-        <p>&copy; 2026 静岡ケンミン集会</p>
-      </div>
-    </div>
-  </footer>
+  {% include footer.html %}
 
   <!-- script.js -->
   <script src="./js/script.js"></script>
