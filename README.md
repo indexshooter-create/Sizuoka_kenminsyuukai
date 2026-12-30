@@ -50,3 +50,29 @@ gitGraph
     merge test/readme id: "PR #2 をマージ" tag: "今までのコード+README"
 ```
 
+### フェッチ
+
+GitHubと進度を合わせるために、最新の履歴を取得する操作。作業中のファイルは変化なし。
+
+```mermaid
+%%{init: {"gitGraph": {"mainBranchName": "手元のmain"}}}%%
+gitGraph
+    commit id: "これまでの更新"
+    branch "GitHubのmain(origin/main)"
+    commit id: "READMEを追加" tag: "fetchで更新をダウンロード"
+```
+
+### プル
+
+GitHubの最新の内容を取得して、今のブランチに取り込む操作。基本はフェッチ＋マージ。
+
+```mermaid
+%%{init: {"gitGraph": {"mainBranchName": "手元のmain"}}}%%
+gitGraph
+    commit id: "これまでの更新"
+    branch "GitHubのmain(origin/main)"
+    commit id: "READMEを追加" tag: "fetchで更新をダウンロード"
+    checkout "手元のmain"
+    merge "GitHubのmain(origin/main)" id: "READMEを反映" tag: "pullで更新をインストール"
+```
+
