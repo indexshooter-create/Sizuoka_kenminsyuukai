@@ -1,0 +1,200 @@
+/* セクション12 */
+
+.section12 .img0 {
+    width: 200px;
+    height: 200px;
+    margin-left: 75px;
+    margin-top: 0px;
+
+}
+
+.section12 .taitorulogo {
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    margin: 0 auto;
+    margin-right: 90px;
+    margin-bottom: 15px;
+    
+   
+}
+
+.section12 .heading-31 {
+    border-bottom: 3px solid #000000;
+    color: #333333;
+    width:300px;
+}
+
+.section12 h1 {
+    font-size: 40px;
+    padding-bottom: 5px;
+    margin-top: 75px;
+    letter-spacing: 1px;
+    
+}
+
+.section12 h2 {
+    font-size: 20px;
+    font-weight: 700px;
+    letter-spacing: 2px;
+    padding-left: 2px;
+    padding-top: 5px; 
+}
+
+/* セクション13 */
+
+.section13 {
+    max-width: 1920px;
+    width: 100%;
+    margin: 0 auto;
+    
+    
+
+}
+
+.section13 .text2 p {
+    font-size: 1rem;
+    letter-spacing: 1px;
+    line-height: 2.2rem;
+    text-align: start;
+    max-width: 700px;
+    width: 100%;;
+
+
+}
+
+.section13 img {
+   width: 18rem;
+   margin: 2px;
+   margin-top: 30px;
+   
+}
+
+.section13 .row1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.section13 .text2 {
+    border: 0.2rem solid #868686;
+    color: #333333;
+    margin-bottom: 30px;
+    max-width: 600px;
+    width: 100%;
+    padding: 5px;
+    margin-left: 670px;
+    
+}
+
+@media screen and (max-width: 480px) {
+/* セクション12 */
+
+.section12 .img0 {
+    width: 100%;
+    max-width: 9rem;
+    height: 100%;
+    max-height: 9rem;
+    margin-left: 20px;
+
+}
+
+.section12 .taitorulogo {
+    margin-bottom: 30px;
+    margin: 0 auto;
+}
+
+.section12 .taitorulogo .text {
+    margin-right: 42px;
+    margin-top: 30px;
+}
+
+.section12 .heading-31 {
+    border-bottom: 2px solid #000000;
+    width: 100%;
+    max-width: 200px;
+}
+
+.section12 h1 {
+    font-size: 2rem;
+    margin-top: 0px;
+    
+}
+
+.section12 h2 {
+  font-size: 0.8rem;
+    letter-spacing: 1px;
+    padding-left: 1px;
+}
+
+/* セクション13 */
+
+.section13 {
+    max-width: 360px;
+    
+
+}
+
+.section13 .text2 p {
+    font-size: 0.6rem;
+    letter-spacing: 0px;
+    line-height: 1.5rem;
+    text-align: center;
+    ;
+    font-weight: 400;
+    padding: 8px;
+    background-color: #ffffff;
+
+}
+
+.section13 img {
+   width: 10.3rem;
+   margin-bottom: 10px;
+   margin-top: 0px;
+   
+}
+
+.section13 .text2 {
+    border: 2px solid #797878;
+    margin-bottom: 30px;
+    padding: 0px;
+    margin-left: 0px;
+}
+}
+
+@media screen and (max-width: 402px) {
+/* セクション12 */
+
+.section12 .img0 {
+    margin-left: 20px;
+
+}
+
+.section12 .taitorulogo {
+    margin-bottom: 30px;
+    margin: 0 auto;
+}
+
+.section12 .taitorulogo .text {
+    margin-right: 42px;
+    margin-top: 30px;
+}
+
+.section12 h1 {
+    margin-top: 0px;
+    
+}
+
+/* セクション13 */
+
+.section13 img {
+   margin-bottom: 10px;
+   margin-top: 0px;
+   
+}
+
+.section13 .text2 {
+    margin-bottom: 30px;
+    margin-left: 0px;
+}
+}

@@ -1,0 +1,147 @@
+/* セクション14 */
+
+.section14 .img0 {
+    width: 200px;
+    height: 200px;
+    margin-left: 75px;
+    margin-top: 20px;
+
+}
+
+.section14 .taitorulogo {
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    margin: 0 auto;
+    margin-right: 150px;
+    margin-bottom: 15px;
+}
+
+.section14 .heading-31 {
+    border-bottom: 3px solid #000000;
+    color: #333333;
+    width:250px;
+}
+
+.section14 h1 {
+    font-size: 40px;
+    padding-bottom: 5px;
+    margin-top: 75px;
+    letter-spacing: 1px;
+    
+}
+
+.section14 h2 {
+    font-size: 20px;
+    font-weight: 700px;
+    letter-spacing: 7px;
+    padding-left: 2px;
+    padding-top: 5px; 
+}
+
+/* セクション15 */
+
+.section15 {
+   width: 100%;
+    max-width: 1920px; 
+    background-color: #ffffff;
+    margin: 0 auto;
+}
+
+.section15 .container {
+    width: 100%;
+    max-width: 1920px;
+    background-color: #ddf0f1;
+    border-radius: 0px 0px 0px 0px;
+    margin: 0px auto;
+    
+}
+
+@media screen and (max-width: 480px) {
+/* セクション14 */
+
+.section14 .img0 {
+    width: 100%;
+    max-width: 9rem;
+    height: 100%;
+    max-height: 9rem;
+    margin-left: 20px;
+
+}
+
+.section14 .taitorulogo {
+    margin-bottom: 30px;
+    margin: 0 auto;
+}
+
+.section14 .heading-31 {
+    border-bottom: 2px solid #000000;
+    width: 100%;
+    max-width: 200px;
+}
+
+.section14 h1 {
+    font-size: 2rem;
+    margin-top: 0px;
+    
+}
+
+.section14 h2 {
+  font-size: 1rem;
+    letter-spacing: 5px;
+    padding-left: 1px;
+}
+
+.section14 .taitorulogo .text {
+    margin-right: 42px;
+    margin-top: 30px;
+}
+
+/* セクション15 */
+
+.section15 {
+    margin: 0 auto;
+}
+
+.section15 .container {
+    max-width: 700px;
+    margin: 0 auto;
+
+}
+}
+
+@media screen and (max-width: 402px) {
+/* セクション14 */
+
+.section14 .img0 {
+    margin-left: 20px;
+
+}
+
+.section14 .taitorulogo {
+    margin-bottom: 30px;
+    margin: 0 auto;
+}
+
+.section14 h1 {
+    font-size: 1.5rem;
+    margin-top: 0px;
+    
+}
+
+.section14 .taitorulogo .text {
+    margin-right: 42px;
+    margin-top: 30px;
+}
+
+/* セクション15 */
+
+.section15 {
+    margin: 0 auto;
+}
+
+.section15 .container {
+    margin: 0 auto;
+
+}
+}

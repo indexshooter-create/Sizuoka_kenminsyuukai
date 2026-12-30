@@ -1,0 +1,278 @@
+html {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+    font-family: "Noto Sans JP", sans-serif;
+    color: #000000;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+/* ヘッダー */
+
+header {
+    font-weight: 700;
+    width: 100%;
+}
+
+header .container {
+    max-width: 1720px;
+    width: 100%;
+    margin: 0 auto;
+   
+}
+
+header .container img {
+    max-width: 28rem;
+    width: 100%;
+    padding: 10px;   
+}
+
+header .row {
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    height: 100%;
+
+}
+
+header ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    
+}
+
+header ul li {
+    font-size: 18px;
+    margin: 8px;
+    letter-spacing: 1px;
+}
+
+header ul li a:hover {
+    background-color: rgb(212, 219, 219);
+    border-radius: 10px;
+    transition-duration: 0.2s;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+}
+
+/* メニューのスタイル */
+
+.menu {
+  position: fixed;
+  top: 0;
+  right: -100%; /* 初期状態画面の外 */
+  width: 300px;
+  height: 100%;
+  color: #333;
+  transition: right 0.3s ease; /* スライドインのアニメーション */
+  padding: 20px;
+  box-sizing: border-box;
+  z-index: 10;
+     background:
+  linear-gradient(
+    150deg,
+    #a7ebeb,
+    #b4e7bf
+  );
+}
+
+/* メニューが開いているとき */
+
+.menu.open {
+  right: 0;
+  width: 100%;
+  max-width: 200px;
+}
+
+/* ボタンのスタイル */
+
+.hamburger {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  width: 30px;
+  cursor: pointer;
+  z-index: 20;
+}
+
+.hamburger span {
+  display: block;
+  height: 3px;
+  width: 100%;
+  background-color: #333;
+  margin: 5px 0;
+  transition: 0.4s;
+}
+
+/* バツ印に変化するスタイル */
+
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* メニューリストのスタイル */
+
+.menu ul {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 80px;
+}
+
+.menu li {
+  padding: 20px 0;
+  border-bottom: 1px solid #444;
+}
+
+.menu li a {
+  color: #333;
+  text-decoration: none;
+  display: block;
+}
+
+/* フッター */
+
+footer {
+    background-color: #c7c9c7;
+    margin-top: 50px;
+}
+
+footer .row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 1920px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+footer img {
+height: 50px;
+width: 50px;
+
+}
+
+footer p {
+    font-size: 1rem;
+    margin-left: 50px;
+}
+
+@media screen and (max-width: 480px) {
+/* フッター */
+
+footer {
+    margin-top: 15px;
+}
+
+footer .row {
+    margin: 0 auto;
+}
+
+footer img {
+height: 40px;
+width: 40px;
+
+}
+
+footer p {
+    font-size: 0.7rem;
+    margin-left: 10px;
+}
+
+/* ヘッダー */
+
+header .container {
+    max-width: 412px;
+    margin: 0 auto;
+   
+}
+
+header .container img {
+    max-width: 25rem;
+    transition-duration: 0.2s;
+}
+
+header .row {
+    justify-content:center;
+    margin-top: 30px;
+}
+
+header ul {
+    justify-content: center;
+    
+}
+
+header ul li {
+    font-size: 0.6rem;
+    margin: 2px;
+}
+
+ /* 表（イベント概要と活動記録） */
+
+ tbody,
+ tr,
+ td {
+    display: block;
+    width: 99%;
+    margin: 0 auto;
+  }
+}
+
+@media screen and (max-width: 402px) {
+/* フッター */
+
+footer {
+    margin-top: 15px;
+}
+
+footer .row {
+    margin: 0 auto;
+}
+
+footer p {
+    margin-left: 10px;
+}
+
+/* ヘッダー */
+
+header .container {
+    margin: 0 auto;
+   
+}
+
+header .row {
+    margin-top: 30px;
+}
+
+header ul li {
+    font-size: 0.5rem;
+    margin: 2px;
+}
+
+ /* 表（イベント概要と活動記録） */
+
+ tbody,
+ tr,
+ td {
+    margin: 0 auto;
+  }
+}
