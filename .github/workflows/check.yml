@@ -1,9 +1,9 @@
-# mainへのプルリクエストで、公開前チェックを実行する
+# プルリクエストで、公開前チェックを実行する（変更前はプルリクエストの向き先）
+# ブランチを積み上げるときのために、main以外に向けたものも対象にする
 name: check
 
 on:
   pull_request:
-    branches: [main]
 
 permissions:
   contents: read

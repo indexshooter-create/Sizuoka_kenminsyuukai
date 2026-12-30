@@ -56,6 +56,24 @@ export async function capture(browser, url, pages, errors) {
   return shots;
 }
 
+// 古い名前のページを開いたら、新しいページに移動するか
+export async function checkRedirects(browser, url, pages, redirects) {
+  const failures = [];
+  const page = await browser.newPage();
+  page.setDefaultTimeout(5000);
+  for (const [from, to] of redirects) {
+    try {
+      if (!pages.includes(to)) throw new Error(`${to}がない`);
+      await page.goto(`${url}/${from}`, { waitUntil: 'commit' });
+      await page.waitForURL(`${url}/${to}`);
+    } catch (e) {
+      failures.push(`${from}: ${to}に転送されない（${e.message.split('\n')[0]}）`);
+    }
+  }
+  await page.close();
+  return failures;
+}
+
 // ハンバーガーメニューと画像の拡大表示が動くか
 export async function checkBehavior(browser, url, pages) {
   const failures = [];
