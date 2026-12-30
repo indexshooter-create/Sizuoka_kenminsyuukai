@@ -16,6 +16,17 @@ export function listFiles(dir, prefix = '') {
 
 export const pagesOf = (files) => files.filter((f) => f.endsWith('.html') && !f.includes('/')).sort();
 
+// 名前を変えたページの、古い名前から転送するだけのページ（古い名前 → 新しい名前）
+export function redirectsOf(dir, files) {
+  const redirects = new Map();
+  for (const page of pagesOf(files)) {
+    const html = fs.readFileSync(path.join(dir, page), 'utf8');
+    const m = html.match(/<meta http-equiv="refresh" content="0; url=\.\/([^"]+)">/);
+    if (m) redirects.set(page, m[1]);
+  }
+  return redirects;
+}
+
 // エラーは「ページ | 内容」ごとに件数を数える（行番号は変わるので使わない）
 export function add(map, key) {
   map.set(key, (map.get(key) ?? 0) + 1);
