@@ -36,6 +36,7 @@ GitHub Pagesの設定ファイル。`exclude`に書いたファイルは、サ�
 - マージは人が行う。AIはマージしない。
 - 表示を変えたら、PCとスマホの両方の幅で確認する。
 - 変更を行ったら、変更元のブランチと比べてデグレードが発生していないかを確認する。確認には[公開前チェック](#公開前チェック)を使い、比較先は変更元のブランチにする。
+- 見た目が変わった場合は、プルリクエストに変更前と変更後のスクリーンショットを比較する表を入れる（[比較表の作り方](#比較表の作り方)）。
 - コミットメッセージは日本語で書く。
 - プルリクエストは「目的・変更内容・設計者チェック」で書く（[テンプレート](https://github.com/indexshooter-create/Sizuoka_kenminsyuukai/wiki/Pull-Request%E3%81%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88)）。
 - イシューは「問題（目的）・解決方法」で書く（[テンプレート](https://github.com/indexshooter-create/Sizuoka_kenminsyuukai/wiki/Issue%E3%81%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88)）。
@@ -54,6 +55,22 @@ npm ci
 npx playwright install chromium
 git worktree add ../base origin/main
 node tests/check.mjs ../base . report
+```
+
+### 比較表の作り方
+
+画像は`report`の`*_base.png`（変更前）と`*_head.png`（変更後）を使う。プルリクエストの本文を`report/body.md`に書き、表を入れる。
+
+```md
+| ページ・画面幅 | 変更前 | 変更後 |
+|---|---|---|
+| gaiyou 402px | ![変更前](./gaiyou_402_base.png) | ![変更後](./gaiyou_402_head.png) |
+```
+
+`--attach`で画像をアップロードする（新規作成の場合は`gh pr create`で同じ指定をする）。
+
+```sh
+gh pr edit <番号> --body-file report/body.md --attach report/gaiyou_402_base.png --attach report/gaiyou_402_head.png
 ```
 
 ## 入れてはいけない情報
