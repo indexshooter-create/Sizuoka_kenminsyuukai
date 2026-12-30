@@ -36,8 +36,8 @@ GitHub Pagesの設定ファイル。`exclude`に書いたファイルは、サ�
 - マージは人が行う。AIはマージしない。
 - 表示を変えたら、PCとスマホの両方の幅で確認する。
 - コミットメッセージは日本語で書く。
-- プルリクエストは「目的・変更内容・設計者チェック」で書く。
-- イシューは「問題（目的）・解決方法」で書く。
+- プルリクエストは「目的・変更内容・設計者チェック」で書く（[テンプレート](https://github.com/indexshooter-create/Sizuoka_kenminsyuukai/wiki/Pull-Request%E3%81%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88)）。
+- イシューは「問題（目的）・解決方法」で書く（[テンプレート](https://github.com/indexshooter-create/Sizuoka_kenminsyuukai/wiki/Issue%E3%81%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88)）。
 
 ## 公開前チェック
 
