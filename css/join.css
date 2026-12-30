@@ -758,9 +758,40 @@
 }
 
 @media screen and (min-width: 481px) and (max-width: 1199px) {
+  /* 1列に並ぶので、文章と画像を箱の中央に揃える */
+  .section9-3 .row2,
+  .section10 .row1 {
+    justify-content: center;
+  }
+
+  .section9-3 .row2 p {
+    margin: 0 auto;
+    padding: 0 16px;
+  }
+
+  .section10 .ate {
+    width: 100%;
+  }
+
+  .section9-3 img,
   .section10 .row1 img {
-    margin-left: 20px;
-    max-width: min(45rem, calc(100vw - 100px));
+    display: block;
+    max-width: min(45rem, calc(100% - 32px));
+    margin: 20px auto;
+  }
+
+  .section10 .text2 {
+    margin-left: 0;
+    margin-right: 24px;
+  }
+
+  .section10 .text3 {
+    margin-right: 0;
+  }
+
+  .section11 .text1 h2 {
+    margin-left: auto;
+    margin-right: auto;
   }
 
   /* 左右の画像は、文章の下に2枚並べる */

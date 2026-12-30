@@ -549,3 +549,23 @@ margin: 0 auto;
     min-width: 0;
   }
 }
+
+/* 1列に並ぶ幅では、文章と画像を箱の中央に揃える */
+@media screen and (min-width: 481px) and (max-width: 1199px) {
+  .section2-2 .row,
+  .section3-2 .row {
+    justify-content: center;
+  }
+
+  .section2-2 .row p,
+  .section3-2 .row p {
+    margin: 0 auto;
+    padding: 0 16px;
+  }
+
+  .section2-2 .row img,
+  .section3-2 .row img {
+    max-width: min(45rem, calc(100% - 32px));
+    margin: 20px auto;
+  }
+}
