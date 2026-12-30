@@ -82,6 +82,8 @@ gitGraph
 
 不具合、要望、やることなどを書いて、相談・管理する場所。
 
+テンプレート: [Issueのテンプレート](https://github.com/indexshooter-create/Sizuoka_kenminsyuukai/wiki/Issue%E3%81%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88)
+
 ```mermaid
 flowchart LR
     A["READMEがないと<br>気づく"] --> B["イシュー作成<br>「READMEを追加したい」"]
@@ -93,6 +95,8 @@ flowchart LR
 ### プルリクエストについて
 
 ブランチの変更を`main`に取り込んでもらうための依頼。マージ前に内容を確認可能。
+
+テンプレート: [Pull-Requestのテンプレート](https://github.com/indexshooter-create/Sizuoka_kenminsyuukai/wiki/Pull-Request%E3%81%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88)
 
 ```mermaid
 sequenceDiagram
