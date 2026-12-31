@@ -757,10 +757,9 @@
   }
 }
 
-@media screen and (min-width: 481px) and (max-width: 1199px) {
-  /* 1列に並ぶので、文章と画像を箱の中央に揃える */
-  .section9-3 .row2,
-  .section10 .row1 {
+/* 1列に並ぶ幅では、文章と画像を箱の中央に揃える。横に並びきる幅は場所ごとに違う */
+@media screen and (min-width: 481px) and (max-width: 1799px) {
+  .section9-3 .row2 {
     justify-content: center;
   }
 
@@ -769,11 +768,22 @@
     padding: 0 16px;
   }
 
+  .section9-3 img {
+    display: block;
+    max-width: min(45rem, calc(100% - 32px));
+    margin: 20px auto;
+  }
+}
+
+@media screen and (min-width: 481px) and (max-width: 1599px) {
+  .section10 .row1 {
+    justify-content: center;
+  }
+
   .section10 .ate {
     width: 100%;
   }
 
-  .section9-3 img,
   .section10 .row1 img {
     display: block;
     max-width: min(45rem, calc(100% - 32px));
@@ -788,12 +798,16 @@
   .section10 .text3 {
     margin-right: 0;
   }
+}
 
+@media screen and (min-width: 481px) {
   .section11 .text1 h2 {
     margin-left: auto;
     margin-right: auto;
   }
+}
 
+@media screen and (min-width: 481px) and (max-width: 1199px) {
   /* 左右の画像は、文章の下に2枚並べる */
   .section11 .box {
     flex-wrap: wrap;
