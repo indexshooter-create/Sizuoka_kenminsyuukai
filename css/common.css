@@ -72,7 +72,7 @@ body {
 .menu {
   position: fixed;
   top: 0;
-  right: -100%; /* 初期状態画面の外 */
+  right: min(-100%, -300px); /* 初期状態画面の外。300pxより狭い画面でも隠れるようにする */
   width: 300px;
   height: 100%;
   color: #333;
