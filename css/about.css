@@ -317,6 +317,27 @@ width: 100%;
   }
 }
 
+/* 拡大したときなど、狭い幅では表の余白と文字を小さくする（720px以上は変わらない） */
+@media screen and (min-width: 481px) and (max-width: 719px) {
+  .section5 .midasi,
+  .section5 .midasitop,
+  .section5 .midasibottom,
+  .section5 p,
+  .section5 .texttop,
+  .section5 .textbottom {
+    padding: 24px clamp(16px, calc(10vw - 32px), 40px);
+  }
+
+  .section5 p,
+  .section5 .texttop,
+  .section5 .textbottom {
+    width: min(920px, calc(100vw - 180px));
+    font-size: clamp(1.1rem, calc(5vw - 12px), 1.5rem);
+    /* 対応しているブラウザでは、言葉の切れ目で折り返す */
+    word-break: auto-phrase;
+  }
+}
+
 @media screen and (min-width: 481px) and (max-width: 599px) {
   .section5 .taitorulogo {
     margin-right: 0;
